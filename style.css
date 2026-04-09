@@ -1,0 +1,61 @@
+body{
+background: linear-gradient(135deg,#434344,#87898b);
+font-family: 'Poppins', sans-serif;
+}
+
+.wrap{
+background:white;
+padding:25px;
+width:680px;
+margin:50px auto;
+border-radius:12px;
+box-shadow:0 8px 25px rgba(0,0,0,0.15);
+}
+
+.judul{
+text-align:center;
+font-weight:600;
+color:#0f172a;
+margin-bottom:10px;
+}
+
+.foto-wrap{
+text-align:center;
+margin-bottom:10px;
+}
+
+.foto{
+width:130px;
+height:130px;
+object-fit:cover;
+border-radius:50%;
+border:3px solid #312f2f;
+}
+
+.infoUtama{
+margin-top:10px;
+line-height:1.7;
+font-size:14px;
+color:#232425;
+}
+
+.sub{
+margin-top:22px;
+font-size:16px;
+font-weight:600;
+color:#201f1f;
+border-left:4px solid #141414;
+padding-left:8px;
+}
+
+.custom-list .list-group-item{
+border:none;
+padding:6px 0;
+font-size:14px;
+color:#151616;
+}
+
+.custom-list{
+margin-top:5px;
+margin-bottom:5px;
+}
